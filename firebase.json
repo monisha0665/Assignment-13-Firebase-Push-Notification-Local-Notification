@@ -1,0 +1,27 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "taskflow-86942",
+          "appId": "1:367829985551:android:5bb3f8a05566593bf4767a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "taskflow-86942",
+          "configurations": {
+            "android": "1:367829985551:android:5bb3f8a05566593bf4767a",
+            "ios": "1:367829985551:ios:b2b496a59a44a940f4767a",
+            "web": "1:367829985551:web:fca897a4de524fcaf4767a",
+            "windows": "1:367829985551:web:b0b86cdc1d90ece2f4767a"
+          }
+        }
+      }
+    }
+  }
+}
